@@ -1,6 +1,6 @@
 # Diffusion constraints for solar wind gap filling
 
-Code and results for *Residual Penalties Versus Algebraic Completion In Conditional Diffusion*, by Kevin Lee, NeurIPS 2026 Workshop on Principles of Generative Modeling (PriGM).
+Code and results for [*Residual Penalties Versus Algebraic Completion In Conditional Diffusion*](https://arxiv.org/abs/2611.38528), by Kevin Lee, NeurIPS 2026 Workshop on Principles of Generative Modeling (PriGM).
 
 Can a diffusion model reconstruct a missing hour of solar wind measurements from the 90 minutes on either side? For each five-minute bin, the models reconstruct three mean field components, the mean and variance of field magnitude, and the vector variance. The paper compares models that predict all six with G5, which predicts the first five and calculates vector variance from them. Use the saved observations and scores for the 480 test windows to reproduce Table 1. You can redraw all nine figures on a CPU.
 
@@ -70,11 +70,15 @@ sha256sum --check --quiet SHA256SUMS
 
 ```bibtex
 @inproceedings{lee2026diffusion,
-  author    = {Lee, Kevin},
-  title     = {Residual Penalties Versus Algebraic Completion In Conditional Diffusion},
-  booktitle = {40th Conference on Neural Information Processing Systems ({NeurIPS}),
-               2nd Workshop on Principles of Generative Modeling ({PriGM})},
-  year      = {2026}
+  author        = {Lee, Kevin},
+  title         = {Residual Penalties Versus Algebraic Completion In Conditional Diffusion},
+  booktitle     = {40th Conference on Neural Information Processing Systems ({NeurIPS}),
+                   2nd Workshop on Principles of Generative Modeling ({PriGM})},
+  year          = {2026},
+  eprint        = {2611.38528},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.38528}
 }
 ```
 

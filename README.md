@@ -4,6 +4,12 @@ Code and results for [*Residual Penalties Versus Algebraic Completion In Conditi
 
 Can a diffusion model reconstruct a missing hour of solar wind measurements from the 90 minutes on either side? For each five-minute bin, the models reconstruct three mean field components, the mean and variance of field magnitude, and the vector variance. The paper compares models that predict all six with G5, which predicts the first five and calculates vector variance from them. Use the saved observations and scores for the 480 test windows to reproduce Table 1. You can redraw all nine figures on a CPU.
 
+## NeurIPS 2026 PriGM poster
+
+[![Preview of the solar wind workshop poster](presentation/Poster.png)](presentation/Poster.pdf)
+
+[Open the full poster PDF](presentation/Poster.pdf). The print size is 61 cm wide × 90 cm high.
+
 ## Start with Table 1
 
 Use Python 3.10 or later. From a terminal on Linux or macOS, clone the repository and install the packages in a virtual environment.
